@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Tepozán - Planta Medicinal</title>
+
+    <style>
+        body {
+            background-color: #eaf5e5;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            color: #304b32;
+        }
+
+        header {
+            background-color: #477c4b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin: 5px;
+        }
+
+        .contenido {
+            background-color: white;
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h2 {
+            color: #477c4b;
+            border-bottom: 2px solid #b5d4a9;
+            padding-bottom: 8px;
+        }
+
+        .foto {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            margin: 20px auto;
+            border-radius: 15px;
+        }
+
+        .dato {
+            background-color: #edf7e9;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            color: #477c4b;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 EL TEPOZÁN 🌿</h1>
+    <p>Una planta importante de la naturaleza mexicana</p>
+</header>
+
+<div class="contenido">
+
+    <h2>Nombre científico</h2>
+    <p><i>Buddleja cordata</i> Kunth.</p>
+
+    <h2>¿Qué es el Tepozán?</h2>
+    <p>
+        El tepozán es un árbol o arbusto originario de México.
+        Es una planta que crece en diferentes regiones del país
+        y es conocida por sus características hojas y flores.
+    </p>
+
+    <h2>Imagen del Tepozán</h2>
+
+    <img
+        class="foto"
+        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tepoz%C3%A1n_%28Buddleja_cordata%29_I.jpg/1280px-Tepoz%C3%A1n_%28Buddleja_cordata%29_I.jpg"
+        alt="Árbol de Tepozán con hojas y flores">
+
+    <p style="text-align:center; font-size:13px;">
+        Imagen: Juan Carlos Fonseca Mata / Wikimedia Commons,
+        licencia CC BY-SA 4.0.
+    </p>
+
+    <h2>Descripción</h2>
+    <p>
+        El tepozán puede crecer como árbol o arbusto y alcanzar
+        hasta 20 metros de altura. Tiene hojas grandes de color
+        verde oscuro y una parte inferior blanquecina.
+        Sus flores son pequeñas y crecen agrupadas en racimos.
+    </p>
+
+    <h2>Importancia</h2>
+    <p>
+        El tepozán es importante porque ayuda a recuperar
+        los espacios naturales, favorece el cuidado del suelo
+        y sirve de alimento para algunos insectos polinizadores.
+        También tiene usos tradicionales en la medicina popular.
+    </p>
+
+    <div class="dato">
+        <h2>🌱 Dato curioso</h2>
+        <p>
+            ¿Sabías que las hojas del tepozán tienen una
+            apariencia aterciopelada y blanquecina por la parte
+            de abajo? Esta es una de sus características más
+            especiales.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Proyecto escolar - Plantas medicinales de México 🌿</p>
+</footer>
+
+</body>
+</html>
+
